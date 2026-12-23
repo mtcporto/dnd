@@ -34,12 +34,12 @@
     "items:review-summaries": "node --env-file=.env.local scripts/review-item-summaries.cjs"
   },
   "dependencies": {
-    "@better-auth/drizzle-adapter": "^1.7.7",
+    "@better-auth/drizzle-adapter": "^1.7.31",
     "@libsql/client": "^0.18.0",
-    "better-auth": "^1.7.7",
+    "better-auth": "^1.7.31",
     "drizzle-orm": "^0.45.4",
     "motion": "^14.1.0",
-    "next": "16.4.2",
+    "next": "16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-markdown": "^10.1.0",
@@ -56,7 +56,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "sharp": "^0.35.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.71.2"
+    "typescript-eslint": "^8.75.0"
   },
   "overrides": {
     "esbuild": "^0.28.2"
